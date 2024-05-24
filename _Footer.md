@@ -1,0 +1,1 @@
+He will not shout or cry out, or raise his voice in the streets. A bruised reed he will not break, and a smoldering wick he will not snuff out. --- Isaiah 42:2--3
